@@ -1,0 +1,157 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "type": "Credit",
+      "amount": 45.20,
+      "transactionName": "IKEA",
+      "transactionDescription": "Furniture purchase for living room",
+      "date": "2024-12-21T14:30:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "home",
+      "imageUrl": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Visa ****1234",
+      "status": "Completed"
+    },
+    {
+      "id": "2",
+      "type": "Credit",
+      "amount": 32.50,
+      "transactionName": "Target",
+      "transactionDescription": "Grocery shopping",
+      "date": "2024-12-20T17:15:00",
+      "pending": true,
+      "authorizedUser": null,
+      "icon": "shopping-cart",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Mastercard ****5678",
+      "status": "Pending"
+    },
+    {
+      "id": "3",
+      "type": "Payment",
+      "amount": 500.00,
+      "transactionName": "Salary Deposit",
+      "transactionDescription": "Monthly salary payment",
+      "date": "2024-12-19T09:00:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "money-bill-wave",
+      "imageUrl": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Direct Deposit",
+      "status": "Completed"
+    },
+    {
+      "id": "4",
+      "type": "Credit",
+      "amount": 4.75,
+      "transactionName": "Starbucks",
+      "transactionDescription": "Coffee and pastry",
+      "date": "2024-12-18T10:30:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Visa ****1234",
+      "status": "Completed"
+    },
+    {
+      "id": "5",
+      "type": "Credit",
+      "amount": 28.00,
+      "transactionName": "Netflix",
+      "transactionDescription": "Monthly subscription",
+      "date": "2024-12-17T20:00:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "play",
+      "imageUrl": "https://images.unsplash.com/photo-1489599808660-4b8a4b4b4b4b?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Visa ****1234",
+      "status": "Completed"
+    },
+    {
+      "id": "6",
+      "type": "Credit",
+      "amount": 24.50,
+      "transactionName": "Uber Eats",
+      "transactionDescription": "Food delivery",
+      "date": "2024-12-16T18:30:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "utensils",
+      "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Mastercard ****5678",
+      "status": "Completed"
+    },
+    {
+      "id": "7",
+      "type": "Credit",
+      "amount": 89.99,
+      "transactionName": "Amazon",
+      "transactionDescription": "Online shopping - electronics",
+      "date": "2024-12-15T15:20:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "shopping-bag",
+      "imageUrl": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Visa ****1234",
+      "status": "Completed"
+    },
+    {
+      "id": "8",
+      "type": "Credit",
+      "amount": 2.50,
+      "transactionName": "Metro",
+      "transactionDescription": "Public transportation",
+      "date": "2024-12-14T09:15:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "bus",
+      "imageUrl": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Contactless Payment",
+      "status": "Completed"
+    },
+    {
+      "id": "9",
+      "type": "Credit",
+      "amount": 15.80,
+      "transactionName": "McDonald's",
+      "transactionDescription": "Fast food lunch",
+      "date": "2024-12-13T13:45:00",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "hamburger",
+      "imageUrl": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Visa ****1234",
+      "status": "Completed"
+    },
+    {
+      "id": "10",
+      "type": "Credit",
+      "amount": 18.75,
+      "transactionName": "CVS Pharmacy",
+      "transactionDescription": "Prescription medication",
+      "date": "2024-12-12T16:10:00",
+      "pending": false,
+      "authorizedUser": "John Smith",
+      "icon": "pills",
+      "imageUrl": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=100&h=100&fit=crop&crop=center",
+      "cardType": "Visa ****1234",
+      "status": "Completed"
+    }
+  ],
+  "cardBalance": {
+    "current": 17.30,
+    "available": 1482.70
+  },
+  "dailyPoints": {
+    "current": 456,
+    "formatted": "456K"
+  },
+  "paymentStatus": {
+    "status": "No Payment Due",
+    "message": "You've paid your September balance.",
+    "completed": true
+  }
+}

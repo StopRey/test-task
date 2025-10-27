@@ -1,0 +1,151 @@
+.transaction-detail-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f2f2f6;
+  padding: 20px;
+  position: relative;
+  font-family: Arial, sans-serif;
+  color: #000;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  color: #007bff;
+  cursor: pointer;
+}
+
+.main-info {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+  font-size: 32px;
+  color: white;
+}
+
+.amount-value {
+  font-size: 40px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.transaction-name {
+  font-size: 16px;
+  text-transform: lowercase;
+  margin-bottom: 5px;
+  color: #a9a9ae;
+}
+
+.transaction-date {
+  font-size: 14px;
+  color: #a9a9ae;
+  margin-bottom: 30px;
+}
+
+.mini-table {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.table-column {
+  background-color: #fefefe;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 150px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.total-column {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.label {
+  font-size: 12px;
+  color: #888;
+}
+
+.value {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.value-status{
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.value-card{
+  font-size: 14px;
+  color: #bebec0;
+}
+
+.top-items {
+  gap: 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mini-table-vertical {
+  display: flex;
+  flex-direction: column;
+  background-color: #fefefe;
+  padding-right: 16px;
+  padding-left: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 8px;
+  width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.table-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+.table-item-status {
+  display: flex;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  color: #888;
+}
+
+.label-black {
+  font-size: 14px;
+  font-weight: 600;
+  color: #040404;
+}
+
+.value {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.divider {
+  height: 1px;
+  background-color: #f2f2f2;
+  margin: 10px 0;
+}
